@@ -1,0 +1,39 @@
+name: nve
+title: "NVE: Norwegian Hydropower Reservoirs"
+description: >
+  The weekly filling of the hydropower reservoirs of Norway since 1995, from the Norwegian Water Resources and Energy
+  Directorate.
+version: 0.0.1
+logo:
+  light_theme: logo/light.svg
+  dark_theme: logo/dark.svg
+  monochrome: logo/monochrome.svg
+
+functions:
+  - name: nve_reservoirs
+    kind: table
+    description: "Norway hydro reservoir filling by week."
+    parameters: []
+
+  - name: nve_reservoir_ranges
+    kind: table
+    description: "Norway hydro reservoir filling: minimum, median and maximum by week."
+    parameters: []
+
+examples:
+  - title: "Norway hydro reservoir filling by week"
+    description: The first 10 rows.
+    function: nve_reservoirs
+    statements:
+      - |
+        SELECT *
+        FROM nve_reservoirs()
+        LIMIT 10
+  - title: "Norway hydro reservoir filling: minimum, median and maximum "
+    description: The first 10 rows.
+    function: nve_reservoir_ranges
+    statements:
+      - |
+        SELECT *
+        FROM nve_reservoir_ranges()
+        LIMIT 10

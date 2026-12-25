@@ -1,0 +1,28 @@
+[
+ {
+  "dato_Id": "2020-11-15",
+  "omrType": "EL",
+  "omrnr": 1,
+  "iso_aar": 2020,
+  "iso_uke": 46,
+  "fyllingsgrad": 0.97436064,
+  "kapasitet_TWh": 6.0032635,
+  "fylling_TWh": 5.849344,
+  "neste_Publiseringsdato": "2020-11-25T13:00:00",
+  "fyllingsgrad_forrige_uke": 0.99740624,
+  "endring_fyllingsgrad": -0.0230456
+ },
+ {
+  "dato_Id": "2011-08-28",
+  "omrType": "EL",
+  "omrnr": 4,
+  "iso_aar": 2011,
+  "iso_uke": 34,
+  "fyllingsgrad": 0.7864988,
+  "kapasitet_TWh": 21.079208,
+  "fylling_TWh": 16.578772,
+  "neste_Publiseringsdato": "0001-01-01T00:00:00",
+  "fyllingsgrad_forrige_uke": 0.7871927,
+  "endring_fyllingsgrad": -0.0006939173
+ }
+]

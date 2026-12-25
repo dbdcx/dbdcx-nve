@@ -1,0 +1,24 @@
+[
+ {
+  "omrType": "EL",
+  "omrnr": 1,
+  "iso_uke": 1,
+  "minFyllingsgrad": 0.4569424,
+  "minFyllingTWH": 2.7431457,
+  "medianFyllingsGrad": 0.6194726,
+  "medianFylling_TWH": 3.7188573,
+  "maxFyllingsgrad": 0.7595958,
+  "maxFyllingTWH": 4.560054
+ },
+ {
+  "omrType": "EL",
+  "omrnr": 1,
+  "iso_uke": 2,
+  "minFyllingsgrad": 0.42260963,
+  "minFyllingTWH": 2.5370371,
+  "medianFyllingsGrad": 0.5897099,
+  "medianFylling_TWH": 3.5401835,
+  "maxFyllingsgrad": 0.698276,
+  "maxFyllingTWH": 4.191935
+ }
+]
