@@ -30,7 +30,7 @@ SELECT * FROM nve_reservoirs() LIMIT 10
 
 | Column | Type | |
 | --- | --- | --- |
-| `dato_Id` | varchar | Date of the measurement: the Sunday that ends the week. |
+| `dato_Id` | date | Date of the measurement: the Sunday that ends the week. |
 | `omrType` | varchar | Kind of area: NO (all of Norway), EL (electricity price area) or VASS (watercourse area). |
 | `omrnr` | bigint | Number of the area within its kind, e.g. EL 2 is price area NO2; 0 for all of Norway. |
 | `iso_aar` | bigint | ISO year. |
@@ -40,7 +40,7 @@ SELECT * FROM nve_reservoirs() LIMIT 10
 | `fylling_TWh` | double | Energy stored, TWh. |
 | `fyllingsgrad_forrige_uke` | double | Filling the week before, as a fraction of capacity. |
 | `endring_fyllingsgrad` | double | Change in filling since the week before, as a fraction of capacity. |
-| `neste_Publiseringsdato` | varchar | When the next week's figures are published. |
+| `neste_Publiseringsdato` | timestamp | When the next week's figures are published. |
 
 ### nve_reservoir_ranges
 

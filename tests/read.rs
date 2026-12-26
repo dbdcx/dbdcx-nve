@@ -5,7 +5,7 @@ use std::cell::RefCell;
 use std::sync::LazyLock;
 
 use dbdcx::arrow_array::cast::AsArray;
-use dbdcx::arrow_array::types::Int64Type;
+use dbdcx::arrow_array::types::{Date32Type, Int64Type, TimestampMicrosecondType};
 use dbdcx::arrow_array::{Array, RecordBatch};
 use dbdcx::arrow_schema::DataType;
 use dbdcx_driver::{Argument, Call, Extension, Host, HttpRequest, HttpResponse, Kind, Output, Result};
@@ -74,6 +74,16 @@ fn column(output: &Output, name: &str) -> Vec<String> {
             .clone();
         let value = move |row| match column.data_type() {
             _ if column.is_null(row) => "NULL".to_owned(),
+            DataType::Timestamp(_, _) => column
+                .as_primitive::<TimestampMicrosecondType>()
+                .value_as_datetime(row)
+                .unwrap()
+                .to_string(),
+            DataType::Date32 => column
+                .as_primitive::<Date32Type>()
+                .value_as_date(row)
+                .unwrap()
+                .to_string(),
             DataType::Int64 => column.as_primitive::<Int64Type>().value(row).to_string(),
             _ => column.as_string::<i32>().value(row).to_owned(),
         };

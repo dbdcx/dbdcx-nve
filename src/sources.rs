@@ -12,7 +12,7 @@ pub struct Reservoirs;
 
 impl Source for Reservoirs {
     const COLUMNS: &'static [Column] = &[
-        ("dato_Id", Type::Varchar),
+        ("dato_Id", Type::Date),
         ("omrType", Type::Varchar),
         ("omrnr", Type::BigInt),
         ("iso_aar", Type::BigInt),
@@ -22,7 +22,7 @@ impl Source for Reservoirs {
         ("fylling_TWh", Type::Double),
         ("fyllingsgrad_forrige_uke", Type::Double),
         ("endring_fyllingsgrad", Type::Double),
-        ("neste_Publiseringsdato", Type::Varchar),
+        ("neste_Publiseringsdato", Type::LocalTimestamp),
     ];
 
     fn url(_: &Metadata) -> Result<Url, Error> {
