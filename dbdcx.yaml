@@ -3,7 +3,7 @@ title: "NVE: Norwegian Hydropower Reservoirs"
 description: >
   The weekly filling of the hydropower reservoirs of Norway since 1995, from the Norwegian Water Resources and Energy
   Directorate.
-version: 0.0.3
+version: 0.0.4
 logo:
   light_theme: logo/light.svg
   dark_theme: logo/dark.svg
